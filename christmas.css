@@ -89,7 +89,7 @@ body.xmas{background:var(--cream)}
 @media(max-width:640px){.santa-form .three{grid-template-columns:1fr}.countdown{gap:8px}.countdown div{min-width:0;flex:1;padding:10px 4px 8px}.countdown b{font-size:30px}.countdown span{font-size:11px}}
 .form-note a{color:var(--ink);font-weight:700}
 .prices{grid-template-columns:repeat(2,1fr);max-width:900px;margin-left:auto;margin-right:auto}
-.prices .rows{margin:6px auto 0;max-width:280px}
+.prices .rows{margin:6px auto 4px;max-width:300px;width:100%}
 .prices .row{display:flex;justify-content:space-between;align-items:baseline;padding:10px 0;border-bottom:1px dashed #e3cfb4}
 .prices .row:last-child{border-bottom:0}
 .prices .row span{font-size:18px;color:var(--ink)}
