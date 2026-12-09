@@ -2,15 +2,15 @@
 /* Distinct service choices across both languages. */
 .service-choices{gap:24px;padding-top:24px;padding-bottom:36px}.service-card,.service-card:last-child{border:0;border-radius:22px;overflow:hidden;box-shadow:0 8px 22px rgb(0 0 0 / 12%)}.service-card{transition:background .2s,transform .2s,box-shadow .2s}.service-card:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgb(0 0 0 / 20%)}@media(max-width:640px){.service-choices{gap:18px;padding-top:18px;padding-bottom:28px}.service-card{border-radius:18px}}@media(prefers-reduced-motion:reduce){.service-card{transition:none}.service-card:hover{transform:none}}
 .contact .booking-button{margin-left:14px}.contact .booking-button:first-of-type{margin-left:0}@media(max-width:640px){.contact .booking-button{display:table;margin-left:0}}
-nav{align-items:center}nav anav a
-.nav-xmas{position:relative;display:inline-block;font-weight:800;font-size:19px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:6px 14px;border-radius:30px;background:linear-gradient(135deg,#c8102e,#e0263f 50%,#9e0b23);color:#fff!important;box-shadow:0 0 0 2px #f2c14e,0 4px 14px rgba(200,16,46,.35);overflow:visible}
-.nav-xmas span{background:linear-gradient(90deg,#fff 0,#fff 40%,#ffe08a 50%,#fff 60%,#fff 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:xmas-shine 3s linear infinite}
-.nav-xmas:before,.nav-xmas:after{content:"✦";position:absolute;color:#f2c14e;font-size:13px;pointer-events:none;animation:xmas-twinkle 1.8s ease-in-out infinite}
-.nav-xmas:before{top:-9px;right:-5px}
-.nav-xmas:after{bottom:-8px;left:-4px;font-size:10px;animation-delay:.9s}
-.nav-xmas:hover{background:linear-gradient(135deg,#9e0b23,#c8102e)}
-.nav-xmas[aria-current]{text-decoration:none}
+nav{align-items:center}
+nav a.nav-xmas{position:relative;display:inline-block;font-weight:800;font-size:19px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:6px 14px;border-radius:30px;background:linear-gradient(135deg,#c8102e,#e0263f 50%,#9e0b23);color:#fff!important;box-shadow:0 0 0 2px #f2c14e,0 4px 14px rgba(200,16,46,.35);overflow:visible}
+nav a.nav-xmas span{background:linear-gradient(90deg,#fff 0,#fff 40%,#ffe08a 50%,#fff 60%,#fff 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:xmas-shine 3s linear infinite}
+nav a.nav-xmas:before,nav a.nav-xmas:after{content:"✦";position:absolute;color:#f2c14e;font-size:13px;pointer-events:none;animation:xmas-twinkle 1.8s ease-in-out infinite}
+nav a.nav-xmas:before{top:-9px;right:-5px}
+nav a.nav-xmas:after{bottom:-8px;left:-4px;font-size:10px;animation-delay:.9s}
+nav a.nav-xmas:hover{background:linear-gradient(135deg,#9e0b23,#c8102e)}
+nav a.nav-xmas[aria-current]{text-decoration:none;border:0}
 @keyframes xmas-shine{from{background-position:150% 0}to{background-position:-100% 0}}
 @keyframes xmas-twinkle{0%,100%{opacity:.25;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(45deg)}}
-@media(prefers-reduced-motion:reduce){.nav-xmas span,.nav-xmas:before,.nav-xmas:after{animation:none}.nav-xmas span{color:#fff;background:none}}
-@media(max-width:640px){.nav-xmas{font-size:16px;padding:5px 12px}}
+@media(prefers-reduced-motion:reduce){nav a.nav-xmas span,nav a.nav-xmas:before,nav a.nav-xmas:after{animation:none}nav a.nav-xmas span{color:#fff;background:none}}
+@media(max-width:640px){nav a.nav-xmas{font-size:16px;padding:5px 12px}}
