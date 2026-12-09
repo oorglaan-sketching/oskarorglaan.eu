@@ -73,3 +73,17 @@ body.xmas{background:var(--cream)}
 .form-status.err{color:var(--xred)}
 @media(max-width:640px){.santa-form{grid-template-columns:1fr}}
 .santa-form textarea{min-height:110px;resize:vertical}
+.santa-form .three{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:18px 20px}
+.countdown{display:flex;justify-content:center;gap:14px;margin:0 auto 34px;position:relative}
+.countdown div{background:rgba(0,0,0,.18);border:1px solid rgba(242,193,78,.45);border-radius:12px;min-width:92px;padding:14px 10px 10px}
+.countdown b{display:block;font-family:Georgia,serif;font-size:44px;line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}
+.countdown span{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#ffe9ec;margin-top:6px}
+.countdown-label{position:relative;color:#ffe9ec;font-size:15px;margin:0 0 12px}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.prices article{background:#fff;border:1px solid #efdcc9;border-top:5px solid var(--xgreen);border-radius:10px;padding:26px 24px;text-align:center}
+.prices h3{font-size:20px;margin:0 0 10px}
+.prices .price{font-family:Georgia,serif;font-size:44px;color:var(--xred);line-height:1.1;margin:0}
+.prices .price small{font-size:18px;color:var(--muted);font-family:Arial,sans-serif}
+.prices p{color:var(--muted);font-size:16px;margin:10px 0 0}
+@media(max-width:1000px){.prices{grid-template-columns:1fr}}
+@media(max-width:640px){.santa-form .three{grid-template-columns:1fr}.countdown{gap:8px}.countdown div{min-width:0;flex:1;padding:10px 4px 8px}.countdown b{font-size:30px}.countdown span{font-size:11px}}
