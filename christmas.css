@@ -96,3 +96,9 @@ body.xmas{background:var(--cream)}
 .prices .row b{font-family:Georgia,serif;font-size:34px;color:var(--xred);font-weight:400}
 .prices article{display:flex;flex-direction:column;justify-content:center}
 @media(max-width:640px){.prices{grid-template-columns:1fr}}
+.prices article{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:12px;justify-content:stretch;align-items:center}
+.prices article h3{align-self:start;margin:0}
+.prices .amount{font-family:Georgia,serif;color:var(--xred);font-size:30px;line-height:1.35;margin:0}
+.prices .amount small{font-family:Arial,sans-serif;font-size:17px;color:var(--ink)}
+.prices article>p:last-child{align-self:start;margin:0}
+.prices .price{font-size:30px;line-height:1.35}
