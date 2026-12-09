@@ -63,7 +63,7 @@ body.xmas{background:var(--cream)}
 .santa-form input,.santa-form select{font:inherit;font-weight:400;font-size:16px;padding:12px 14px;border:1px solid #d9c3a5;border-radius:8px;background:#fff;color:var(--ink);width:100%;box-sizing:border-box}
 .santa-form input:focus,.santa-form select:focus{outline:2px solid var(--gold);border-color:var(--xred)}
 .santa-form .hp{position:absolute;left:-9999px}
-.santa-form .actions{grid-column:1/-1;text-align:center}
+.santa-form .actions{grid-column:1/-1;display:flex;justify-content:center;margin:6px 0 0}
 .santa-form button{background:var(--xred);color:#fff;border:0;font:inherit;font-weight:700;font-size:17px;padding:17px 34px;border-radius:40px;cursor:pointer}
 .santa-form button:hover{background:var(--xred-dark)}
 .santa-form button:disabled{opacity:.6;cursor:wait}
