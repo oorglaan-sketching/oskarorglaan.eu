@@ -102,3 +102,7 @@ body.xmas{background:var(--cream)}
 .prices .amount small{font-family:Arial,sans-serif;font-size:17px;color:var(--ink)}
 .prices article>p:last-child{align-self:start;margin:0}
 .prices .price{font-size:30px;line-height:1.35}
+.santa-form select{-webkit-appearance:none;appearance:none;line-height:1.6;padding-right:42px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23555' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 16px center}
+.santa-form input,.santa-form select{height:52px}
+.prices article:last-child{display:flex;flex-direction:column;justify-content:flex-start;gap:10px}
+.prices article:last-child .price,.prices article:last-child p{margin:0}
