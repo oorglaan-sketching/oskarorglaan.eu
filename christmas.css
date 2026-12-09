@@ -109,3 +109,4 @@ body.xmas{background:var(--cream)}
 .prices article,.prices article:last-child{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;text-align:center;gap:10px;grid-row:auto}
 .prices article h3,.prices article .amount,.prices article .price,.prices article p{margin:0;align-self:center}
 .prices .amount,.prices .price{line-height:1.3}
+.prices article>p:last-child{align-self:center}
