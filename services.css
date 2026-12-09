@@ -2,4 +2,4 @@
 /* Distinct service choices across both languages. */
 .service-choices{gap:24px;padding-top:24px;padding-bottom:36px}.service-card,.service-card:last-child{border:0;border-radius:22px;overflow:hidden;box-shadow:0 8px 22px rgb(0 0 0 / 12%)}.service-card{transition:background .2s,transform .2s,box-shadow .2s}.service-card:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgb(0 0 0 / 20%)}@media(max-width:640px){.service-choices{gap:18px;padding-top:18px;padding-bottom:28px}.service-card{border-radius:18px}}@media(prefers-reduced-motion:reduce){.service-card{transition:none}.service-card:hover{transform:none}}
 .contact .booking-button{margin-left:14px}.contact .booking-button:first-of-type{margin-left:0}@media(max-width:640px){.contact .booking-button{display:table;margin-left:0}}
-nav{align-items:center}nav a.nav-xmas{color:#c8102e;font-weight:700;font-size:17px;letter-spacing:.01em}nav a.nav-xmas:hover{color:#9e0b23}
+nav{align-items:center}nav a.nav-xmas{color:#c8102e;font-weight:700;font-size:17px;letter-spacing:.04em;text-transform:uppercase}nav a.nav-xmas:hover{color:#9e0b23}

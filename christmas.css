@@ -87,5 +87,12 @@ body.xmas{background:var(--cream)}
 .prices p{color:var(--muted);font-size:16px;margin:10px 0 0}
 @media(max-width:1000px){.prices{grid-template-columns:1fr}}
 @media(max-width:640px){.santa-form .three{grid-template-columns:1fr}.countdown{gap:8px}.countdown div{min-width:0;flex:1;padding:10px 4px 8px}.countdown b{font-size:30px}.countdown span{font-size:11px}}
-.xmas-hero h1{text-transform:uppercase;font-size:clamp(38px,5.6vw,80px);letter-spacing:.01em}
 .form-note a{color:var(--ink);font-weight:700}
+.prices{grid-template-columns:repeat(2,1fr);max-width:900px;margin-left:auto;margin-right:auto}
+.prices .rows{margin:6px auto 0;max-width:280px}
+.prices .row{display:flex;justify-content:space-between;align-items:baseline;padding:10px 0;border-bottom:1px dashed #e3cfb4}
+.prices .row:last-child{border-bottom:0}
+.prices .row span{font-size:18px;color:var(--ink)}
+.prices .row b{font-family:Georgia,serif;font-size:34px;color:var(--xred);font-weight:400}
+.prices article{display:flex;flex-direction:column;justify-content:center}
+@media(max-width:640px){.prices{grid-template-columns:1fr}}
