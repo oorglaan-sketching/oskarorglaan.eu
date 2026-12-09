@@ -60,8 +60,8 @@ body.xmas{background:var(--cream)}
 .santa-form label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:700;color:var(--ink)}
 .santa-form label.full{grid-column:1/-1}
 .santa-form label small{font-weight:400;color:var(--muted)}
-.santa-form input,.santa-form select{font:inherit;font-weight:400;font-size:16px;padding:12px 14px;border:1px solid #d9c3a5;border-radius:8px;background:#fff;color:var(--ink);width:100%;box-sizing:border-box}
-.santa-form input:focus,.santa-form select:focus{outline:2px solid var(--gold);border-color:var(--xred)}
+.santa-form input,.santa-form select,.santa-form textarea{font:inherit;font-weight:400;font-size:16px;padding:12px 14px;border:1px solid #d9c3a5;border-radius:8px;background:#fff;color:var(--ink);width:100%;box-sizing:border-box}
+.santa-form input:focus,.santa-form select:focus,.santa-form textarea:focus{outline:2px solid var(--gold);border-color:var(--xred)}
 .santa-form .hp{position:absolute;left:-9999px}
 .santa-form .actions{grid-column:1/-1;display:flex;justify-content:center;margin:6px 0 0}
 .santa-form button{background:var(--xred);color:#fff;border:0;font:inherit;font-weight:700;font-size:17px;padding:17px 34px;border-radius:40px;cursor:pointer}
@@ -72,3 +72,4 @@ body.xmas{background:var(--cream)}
 .form-status.ok{color:var(--xgreen);font-size:19px}
 .form-status.err{color:var(--xred)}
 @media(max-width:640px){.santa-form{grid-template-columns:1fr}}
+.santa-form textarea{min-height:110px;resize:vertical}
